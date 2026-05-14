@@ -1,0 +1,17 @@
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\HelpDesk.exe.config
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\HelpDesk.exe
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\HelpDesk.pdb
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\MySql.Data.dll
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\System.Memory.dll
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\bin\Debug\MySql.Data.xml
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.csproj.AssemblyReference.cache
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.Forms.LoginForm.resources
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.Forms.MainForm.resources
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.Forms.RequestEditForm.resources
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.Forms.ClientForm.resources
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.csproj.GenerateResource.cache
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.csproj.CoreCompileInputs.cache
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.csproj.Up2Date
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.exe
+C:\Users\HYPERPC\Desktop\Suxar32\HelpDesk\obj\Debug\HelpDesk.pdb
